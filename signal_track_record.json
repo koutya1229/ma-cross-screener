@@ -892,5 +892,19 @@
     "stopped_out": null,
     "exit_reason": null,
     "phase": "initial"
+  },
+  {
+    "ticker": "1306.T",
+    "category": "plain_etf",
+    "signal": "ゴールデンクロス",
+    "entry_date": "2026-12-07",
+    "entry_price": 409.2,
+    "stop_pct": 3.6,
+    "resolved": false,
+    "exit_date": null,
+    "return_pct": null,
+    "stopped_out": null,
+    "exit_reason": null,
+    "phase": "initial"
   }
 ]
