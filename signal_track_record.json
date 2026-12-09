@@ -906,5 +906,33 @@
     "stopped_out": null,
     "exit_reason": null,
     "phase": "initial"
+  },
+  {
+    "ticker": "1357.T",
+    "category": "leveraged_inverse",
+    "signal": "ゴールデンクロス",
+    "entry_date": "2026-12-09",
+    "entry_price": 3153.0,
+    "stop_pct": 10.2,
+    "resolved": false,
+    "exit_date": null,
+    "return_pct": null,
+    "stopped_out": null,
+    "exit_reason": null,
+    "phase": "initial"
+  },
+  {
+    "ticker": "7974.T",
+    "category": "stock",
+    "signal": "ゴールデンクロス",
+    "entry_date": "2026-12-09",
+    "entry_price": 8906.0,
+    "stop_pct": 7.6,
+    "resolved": false,
+    "exit_date": null,
+    "return_pct": null,
+    "stopped_out": null,
+    "exit_reason": null,
+    "phase": "initial"
   }
 ]
