@@ -934,5 +934,19 @@
     "stopped_out": null,
     "exit_reason": null,
     "phase": "initial"
+  },
+  {
+    "ticker": "1357.T",
+    "category": "leveraged_inverse",
+    "signal": "ゴールデンクロス",
+    "entry_date": "2026-12-11",
+    "entry_price": 3336.0,
+    "stop_pct": 9.9,
+    "resolved": false,
+    "exit_date": null,
+    "return_pct": null,
+    "stopped_out": null,
+    "exit_reason": null,
+    "phase": "initial"
   }
 ]
