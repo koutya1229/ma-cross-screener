@@ -830,12 +830,12 @@
     "entry_date": "2026-12-01",
     "entry_price": 2359.0,
     "stop_pct": 5.0,
-    "resolved": false,
-    "exit_date": null,
-    "return_pct": null,
-    "stopped_out": null,
-    "exit_reason": null,
-    "phase": "trailing"
+    "resolved": true,
+    "exit_date": "2026-12-16",
+    "return_pct": -7.19,
+    "stopped_out": false,
+    "exit_reason": "trailing_stop",
+    "phase": "resolved"
   },
   {
     "ticker": "6861.T",
@@ -844,12 +844,12 @@
     "entry_date": "2026-12-03",
     "entry_price": 15955.0,
     "stop_pct": 6.5,
-    "resolved": false,
-    "exit_date": null,
-    "return_pct": null,
-    "stopped_out": null,
-    "exit_reason": null,
-    "phase": "initial"
+    "resolved": true,
+    "exit_date": "2026-12-11",
+    "return_pct": -7.87,
+    "stopped_out": true,
+    "exit_reason": "initial_stop",
+    "phase": "resolved"
   },
   {
     "ticker": "4188.T",
@@ -858,12 +858,12 @@
     "entry_date": "2026-12-03",
     "entry_price": 1148.5,
     "stop_pct": 6.5,
-    "resolved": false,
-    "exit_date": null,
-    "return_pct": null,
-    "stopped_out": null,
-    "exit_reason": null,
-    "phase": "initial"
+    "resolved": true,
+    "exit_date": "2026-12-11",
+    "return_pct": -11.01,
+    "stopped_out": true,
+    "exit_reason": "initial_stop",
+    "phase": "resolved"
   },
   {
     "ticker": "9432.T",
