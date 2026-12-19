@@ -948,5 +948,33 @@
     "stopped_out": null,
     "exit_reason": null,
     "phase": "initial"
+  },
+  {
+    "ticker": "AMD",
+    "category": "stock",
+    "signal": "ゴールデンクロス",
+    "entry_date": "2026-12-18",
+    "entry_price": 512.84,
+    "stop_pct": 14.3,
+    "resolved": false,
+    "exit_date": null,
+    "return_pct": null,
+    "stopped_out": null,
+    "exit_reason": null,
+    "phase": "initial"
+  },
+  {
+    "ticker": "9433.T",
+    "category": "stock",
+    "signal": "ゴールデンクロス",
+    "entry_date": "2026-12-18",
+    "entry_price": 2878.0,
+    "stop_pct": 4.2,
+    "resolved": false,
+    "exit_date": null,
+    "return_pct": null,
+    "stopped_out": null,
+    "exit_reason": null,
+    "phase": "initial"
   }
 ]
