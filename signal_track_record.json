@@ -919,7 +919,7 @@
     "return_pct": null,
     "stopped_out": null,
     "exit_reason": null,
-    "phase": "initial"
+    "phase": "trailing"
   },
   {
     "ticker": "7974.T",
@@ -998,6 +998,34 @@
     "entry_date": "2026-12-21",
     "entry_price": 675.91,
     "stop_pct": 5.1,
+    "resolved": false,
+    "exit_date": null,
+    "return_pct": null,
+    "stopped_out": null,
+    "exit_reason": null,
+    "phase": "initial"
+  },
+  {
+    "ticker": "SPY",
+    "category": "plain_etf",
+    "signal": "ゴールデンクロス",
+    "entry_date": "2026-12-24",
+    "entry_price": 739.85,
+    "stop_pct": 3.2,
+    "resolved": false,
+    "exit_date": null,
+    "return_pct": null,
+    "stopped_out": null,
+    "exit_reason": null,
+    "phase": "initial"
+  },
+  {
+    "ticker": "GOOGL",
+    "category": "stock",
+    "signal": "ゴールデンクロス",
+    "entry_date": "2026-12-24",
+    "entry_price": 292.38,
+    "stop_pct": 6.1,
     "resolved": false,
     "exit_date": null,
     "return_pct": null,
