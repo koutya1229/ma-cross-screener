@@ -1032,5 +1032,47 @@
     "stopped_out": null,
     "exit_reason": null,
     "phase": "initial"
+  },
+  {
+    "ticker": "1570.T",
+    "category": "leveraged_bull",
+    "signal": "ゴールデンクロス",
+    "entry_date": "2026-12-25",
+    "entry_price": 56000.0,
+    "stop_pct": 8.9,
+    "resolved": false,
+    "exit_date": null,
+    "return_pct": null,
+    "stopped_out": null,
+    "exit_reason": null,
+    "phase": "initial"
+  },
+  {
+    "ticker": "6758.T",
+    "category": "stock",
+    "signal": "ゴールデンクロス",
+    "entry_date": "2026-12-25",
+    "entry_price": 4261.0,
+    "stop_pct": 4.8,
+    "resolved": false,
+    "exit_date": null,
+    "return_pct": null,
+    "stopped_out": null,
+    "exit_reason": null,
+    "phase": "initial"
+  },
+  {
+    "ticker": "8031.T",
+    "category": "stock",
+    "signal": "ゴールデンクロス",
+    "entry_date": "2026-12-25",
+    "entry_price": 4763.0,
+    "stop_pct": 4.8,
+    "resolved": false,
+    "exit_date": null,
+    "return_pct": null,
+    "stopped_out": null,
+    "exit_reason": null,
+    "phase": "initial"
   }
 ]
