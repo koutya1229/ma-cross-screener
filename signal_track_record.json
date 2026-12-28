@@ -914,12 +914,12 @@
     "entry_date": "2026-12-09",
     "entry_price": 3153.0,
     "stop_pct": 10.2,
-    "resolved": false,
-    "exit_date": null,
-    "return_pct": null,
-    "stopped_out": null,
-    "exit_reason": null,
-    "phase": "trailing"
+    "resolved": true,
+    "exit_date": "2026-12-24",
+    "return_pct": -5.42,
+    "stopped_out": false,
+    "exit_reason": "trailing_stop",
+    "phase": "resolved"
   },
   {
     "ticker": "7974.T",
@@ -942,12 +942,12 @@
     "entry_date": "2026-12-11",
     "entry_price": 3336.0,
     "stop_pct": 9.9,
-    "resolved": false,
-    "exit_date": null,
-    "return_pct": null,
-    "stopped_out": null,
-    "exit_reason": null,
-    "phase": "initial"
+    "resolved": true,
+    "exit_date": "2026-12-21",
+    "return_pct": -12.77,
+    "stopped_out": true,
+    "exit_reason": "initial_stop",
+    "phase": "resolved"
   },
   {
     "ticker": "AMD",
@@ -1068,6 +1068,20 @@
     "entry_date": "2026-12-25",
     "entry_price": 4763.0,
     "stop_pct": 4.8,
+    "resolved": false,
+    "exit_date": null,
+    "return_pct": null,
+    "stopped_out": null,
+    "exit_reason": null,
+    "phase": "initial"
+  },
+  {
+    "ticker": "SPXL",
+    "category": "leveraged_bull",
+    "signal": "ゴールデンクロス",
+    "entry_date": "2026-12-28",
+    "entry_price": 230.64,
+    "stop_pct": 9.0,
     "resolved": false,
     "exit_date": null,
     "return_pct": null,
